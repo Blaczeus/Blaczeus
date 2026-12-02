@@ -1,6 +1,6 @@
 # Hi, I'm 𝝗𝝸𝝰𝞁𝝹𝘇𝝴𝝻𝘀 (Anya Joshua Chidiebere) 👋
 
-**Backend-leaning Full-Stack Software Developer**
+**Full-Stack Software Developer**
 
 I build web applications and backend systems, with a focus on clean architecture, reliable business logic, and maintainable code.
 
